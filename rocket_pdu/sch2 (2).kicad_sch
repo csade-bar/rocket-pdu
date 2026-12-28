@@ -5663,6 +5663,18 @@
 		(uuid "269f3986-ac7f-4c38-bf7d-1c5a393abbd7")
 	)
 	(junction
+		(at 186.69 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33c80f1e-967c-48c5-8a44-bebe5c540b04")
+	)
+	(junction
+		(at 186.69 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3498e64c-44b2-44d7-b502-bf2abbc5426b")
+	)
+	(junction
 		(at 66.04 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5909,10 +5921,6 @@
 		(uuid "87a68c73-ea84-466f-af7e-b7cf1276f6cd")
 	)
 	(no_connect
-		(at 93.98 100.33)
-		(uuid "889756a6-2901-48e7-90d7-2e607dc44784")
-	)
-	(no_connect
 		(at 48.26 80.01)
 		(uuid "948bd58e-7054-429f-bcd2-a7b1bb3e7abc")
 	)
@@ -5959,10 +5967,6 @@
 	(no_connect
 		(at 93.98 125.73)
 		(uuid "ba6cf4d1-a835-4bdd-a4ac-d773b5982a75")
-	)
-	(no_connect
-		(at 185.42 62.23)
-		(uuid "ba6d687c-3d88-4151-bd66-0d347e573dc7")
 	)
 	(no_connect
 		(at 48.26 72.39)
@@ -6275,6 +6279,16 @@
 			(type default)
 		)
 		(uuid "2318089b-a18f-41c5-942b-da5d8bb5304a")
+	)
+	(wire
+		(pts
+			(xy 93.98 100.33) (xy 101.6 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23c89e56-7684-4682-85ef-cfe685a2dbe7")
 	)
 	(wire
 		(pts
@@ -7138,7 +7152,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 137.16) (xy 204.47 137.16)
+			(xy 181.61 137.16) (xy 186.69 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7455,6 +7469,26 @@
 			(type default)
 		)
 		(uuid "c3574753-a009-430d-8d2f-d9ec66bbdf7b")
+	)
+	(wire
+		(pts
+			(xy 186.69 137.16) (xy 186.69 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4cf78e4-5d95-47e7-9d30-549be4716d31")
+	)
+	(wire
+		(pts
+			(xy 186.69 137.16) (xy 204.47 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c85aa7d7-db93-49ec-a167-c2fcab2faf9d")
 	)
 	(wire
 		(pts
@@ -7796,6 +7830,16 @@
 		)
 		(uuid "25000fdb-ce62-4ae0-81e7-c02548e15430")
 	)
+	(label "SWO"
+		(at 185.42 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b96313a-afa0-4e60-ab52-dbbb0eed28dd")
+	)
 	(label "EXP2"
 		(at 39.37 138.43 0)
 		(effects
@@ -7975,6 +8019,16 @@
 			(justify left bottom)
 		)
 		(uuid "9b187641-a5f0-40ea-aff4-e3e6e5ed255c")
+	)
+	(label "SWO"
+		(at 101.6 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a336f1b4-ee31-412b-ab77-55bae313fdb7")
 	)
 	(label "EXP2"
 		(at 128.27 60.96 0)
