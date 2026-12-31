@@ -2024,614 +2024,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Q_NMOS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Q_NMOS"
-				(at 5.08 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "N-MOSFET transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NMOS N-MOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_NMOS_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Q_NMOS_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:Q_PMOS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Q_PMOS"
-				(at 5.08 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "P-MOSFET transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "PMOS P-MOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_PMOS_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 -0.381) (xy 3.683 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Q_PMOS_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -3993,6 +3385,909 @@
 						)
 					)
 					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_NMOS_GDS"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NMOS_GDS"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "N-MOSFET transistor, gate/drain/source"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GDS_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_PMOS_GDS"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_PMOS_GDS"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor, gate/drain/source"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GDS_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_PMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_PMOS_GSD"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GSD_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9251,6 +9546,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9333,6 +9640,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C218")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C218")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9406,6 +9725,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0219")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0219")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0219")
 					(unit 1)
 				)
@@ -9488,6 +9819,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9500,7 +9843,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "04135b10-1bee-4614-acdf-7b4243efa574")
 		(property "Reference" "F201"
 			(at 173.99 22.86 90)
@@ -9512,8 +9854,8 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
-			(at 173.99 25.4 90)
+		(property "Value" "0456025.ER"
+			(at 172.212 25.146 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9522,7 +9864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "TPS25982:FUSC10030X305N"
 			(at 173.99 30.988 90)
 			(hide yes)
 			(show_name no)
@@ -9564,6 +9906,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "F201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "F201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "F201")
 					(unit 1)
 				)
@@ -9647,6 +10001,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R221")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R221")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9725,6 +10091,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0216")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0216")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9759,7 +10137,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Wuerth_XHMI-6060"
 			(at 214.63 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9805,10 +10183,22 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "L202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "L202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_NMOS")
+		(lib_id "Transistor_FET:Q_NMOS_GDS")
 		(at 93.98 214.63 270)
 		(unit 1)
 		(body_style 1)
@@ -9829,8 +10219,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Q_NMOS"
-			(at 92.075 223.393 90)
+		(property "Value" "IRFS7437TRLPBF"
+			(at 92.71 224.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9840,7 +10230,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
 			(at 96.52 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -9862,7 +10252,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor"
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
 			(at 93.98 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -9873,18 +10263,30 @@
 				)
 			)
 		)
-		(pin "G"
+		(pin "2"
 			(uuid "bbc688e4-e2c9-4437-b374-ecce7d0da85c")
 		)
-		(pin "S"
+		(pin "1"
 			(uuid "c18981c6-37ce-4a7a-ac98-efa6c11fb589")
 		)
-		(pin "D"
+		(pin "3"
 			(uuid "1008ca4e-6f14-4a06-91c1-67a8a5a210b7")
 		)
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "Q201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "Q201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "Q201")
 					(unit 1)
 				)
@@ -9913,7 +10315,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BOOT"
+		(property "Value" "WAKE"
 			(at 17.018 50.038 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9924,7 +10326,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 20.32 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9966,6 +10368,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "SW201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "SW201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "SW201")
 					(unit 1)
 				)
@@ -10052,6 +10466,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10126,6 +10552,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0212")
 					(unit 1)
 				)
@@ -10208,6 +10646,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0244")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0244")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10282,6 +10732,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0245")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0245")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0245")
 					(unit 1)
 				)
@@ -10367,6 +10829,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R216")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R216")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10441,6 +10915,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0234")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0234")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0234")
 					(unit 1)
 				)
@@ -10524,6 +11010,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C223")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C223")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10597,6 +11095,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0222")
 					(unit 1)
 				)
@@ -10683,6 +11193,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C219")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C219")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10757,6 +11279,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0232")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0232")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0232")
 					(unit 1)
 				)
@@ -10838,6 +11372,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0207")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0207")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10913,6 +11459,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C230")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C230")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C230")
 					(unit 1)
 				)
@@ -11009,6 +11567,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "U203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11084,6 +11654,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R211")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R211")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R211")
 					(unit 1)
 				)
@@ -11166,6 +11748,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#FLG0202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#FLG0202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11240,6 +11834,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0231")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0231")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0231")
 					(unit 1)
 				)
@@ -11325,6 +11931,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C214")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C214")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11401,6 +12019,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C206")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C206")
 					(unit 1)
 				)
@@ -11483,6 +12113,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0214")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0214")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11558,6 +12200,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C229")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C229")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C229")
 					(unit 1)
 				)
@@ -11643,6 +12297,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C216")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C216")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11720,6 +12386,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R201")
 					(unit 1)
 				)
@@ -11803,6 +12481,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R219")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R219")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11876,6 +12566,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0243")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0243")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0243")
 					(unit 1)
 				)
@@ -11957,6 +12659,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0230")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0230")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12031,6 +12745,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0211")
 					(unit 1)
 				)
@@ -12116,6 +12842,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12189,6 +12927,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0220")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0220")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0220")
 					(unit 1)
 				)
@@ -12268,6 +13018,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R223")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R223")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R223")
 					(unit 1)
 				)
@@ -12363,10 +13125,22 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C210")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C210")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_NMOS")
+		(lib_id "Transistor_FET:Q_NMOS_GDS")
 		(at 129.54 214.63 90)
 		(mirror x)
 		(unit 1)
@@ -12387,17 +13161,18 @@
 				)
 			)
 		)
-		(property "Value" "Q_NMOS"
-			(at 129.54 223.52 90)
+		(property "Value" "IRFS7437TRLPBF"
+			(at 136.652 224.536 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
 			(at 127 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -12419,7 +13194,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor"
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
 			(at 129.54 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -12430,18 +13205,30 @@
 				)
 			)
 		)
-		(pin "G"
+		(pin "1"
 			(uuid "cf70cf4a-1f82-4c1e-bc1d-b023dec52dd0")
 		)
-		(pin "S"
+		(pin "2"
 			(uuid "0cb1ce7d-5f80-4ad0-a17b-5c935fa9aedb")
 		)
-		(pin "D"
+		(pin "3"
 			(uuid "4125c6eb-cbb0-4f8b-9c77-518f9647d364")
 		)
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "Q203")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "Q203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "Q203")
 					(unit 1)
 				)
@@ -12524,6 +13311,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0238")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0238")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12537,7 +13336,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c45fa89-f2a3-405f-a909-e747644f7544")
-		(property "Reference" "R_shunt201"
+		(property "Reference" "R229"
 			(at 39.37 212.344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12547,7 +13346,7 @@
 				)
 			)
 		)
-		(property "Value" ".005R"
+		(property "Value" "3m"
 			(at 39.37 214.884 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12599,6 +13398,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R_shunt201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R229")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R_shunt201")
 					(unit 1)
 				)
@@ -12684,6 +13495,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C220")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C220")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12758,6 +13581,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0235")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0235")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0235")
 					(unit 1)
 				)
@@ -12840,6 +13675,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#FLG0203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#FLG0203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12876,7 +13723,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 162.2552 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -12918,6 +13765,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C212")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C212")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C212")
 					(unit 1)
 				)
@@ -12999,6 +13858,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C213")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C213")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C213")
 					(unit 1)
 				)
@@ -13085,6 +13956,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13164,6 +14047,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R207")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R207")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13237,6 +14132,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0201")
 					(unit 1)
 				)
@@ -13320,6 +14227,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R217")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R217")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13393,6 +14312,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0240")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0240")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0240")
 					(unit 1)
 				)
@@ -13475,6 +14406,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0229")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0229")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13509,7 +14452,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Panasonic_PCC-M0530M"
 			(at 213.36 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13551,6 +14494,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "L201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "L201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "L201")
 					(unit 1)
 				)
@@ -13628,6 +14583,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0217")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0217")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0217")
 					(unit 1)
 				)
@@ -13710,6 +14677,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C228")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C228")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C228")
 					(unit 1)
 				)
@@ -13806,6 +14785,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "U202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13884,6 +14875,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C208")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C208")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C208")
 					(unit 1)
 				)
@@ -13969,6 +14972,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C217")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C217")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14042,6 +15057,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0242")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0242")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0242")
 					(unit 1)
 				)
@@ -14121,6 +15148,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R218")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R218")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R218")
 					(unit 1)
 				)
@@ -14206,6 +15245,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "D202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14279,6 +15330,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0221")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0221")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0221")
 					(unit 1)
 				)
@@ -14370,6 +15433,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "J201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14443,6 +15518,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0215")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0215")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0215")
 					(unit 1)
 				)
@@ -14529,6 +15616,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C225")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C225")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14603,6 +15702,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0204")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0204")
 					(unit 1)
 				)
@@ -14688,6 +15799,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C221")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C221")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14766,6 +15889,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "J205")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "J205")
 					(unit 1)
 				)
@@ -14924,6 +16059,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "U205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14999,6 +16146,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R206")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R206")
 					(unit 1)
 				)
@@ -15095,6 +16254,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C209")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C209")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15173,6 +16344,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#FLG0205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#FLG0205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15247,6 +16430,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0209")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0209")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0209")
 					(unit 1)
 				)
@@ -15383,6 +16578,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "U201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "U201")
 					(unit 1)
 				)
@@ -15541,6 +16748,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "U204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15614,6 +16833,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0226")
 					(unit 1)
 				)
@@ -15699,10 +16930,22 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "D205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_PMOS")
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
 		(at 107.95 200.66 270)
 		(mirror x)
 		(unit 1)
@@ -15723,14 +16966,15 @@
 				)
 			)
 		)
-		(property "Value" "Q_PMOS"
-			(at 107.95 194.31 90)
+		(property "Value" "BSS84"
+			(at 104.648 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -15755,7 +16999,7 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor"
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
 			(at 107.95 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -15766,18 +17010,30 @@
 				)
 			)
 		)
-		(pin "S"
+		(pin "3"
 			(uuid "e9b3e55e-b78b-4638-afbe-84baaccef780")
 		)
-		(pin "G"
+		(pin "2"
 			(uuid "bf1880ab-397a-41b9-8e41-581260ce3129")
 		)
-		(pin "D"
+		(pin "1"
 			(uuid "d868db66-69e0-4762-b5b5-5fb6301cb747")
 		)
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "Q202")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "Q202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "Q202")
 					(unit 1)
 				)
@@ -15858,6 +17114,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R204")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R204")
 					(unit 1)
 				)
@@ -15943,6 +17211,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R210")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R210")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16024,6 +17304,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "D204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16099,6 +17391,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R208")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R208")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R208")
 					(unit 1)
 				)
@@ -16185,6 +17489,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "J202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16259,6 +17575,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0228")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0228")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0228")
 					(unit 1)
 				)
@@ -16340,6 +17668,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R214")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R214")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R214")
 					(unit 1)
 				)
@@ -16426,6 +17766,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "D203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16503,6 +17855,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R225")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R225")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R225")
 					(unit 1)
 				)
@@ -16589,6 +17953,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16664,6 +18040,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#FLG0201")
 					(unit 1)
 				)
@@ -16747,6 +18135,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16825,6 +18225,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16899,6 +18311,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#FLG0204")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#FLG0204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#FLG0204")
 					(unit 1)
 				)
@@ -16995,6 +18419,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17070,6 +18506,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C231")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C231")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C231")
 					(unit 1)
 				)
@@ -17156,6 +18604,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R213")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R213")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17233,6 +18693,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R215")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R215")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R215")
 					(unit 1)
 				)
@@ -17339,6 +18811,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D201")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "D201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17413,6 +18897,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0241")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0241")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0241")
 					(unit 1)
 				)
@@ -17498,6 +18994,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C222")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C222")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17512,7 +19020,7 @@
 		(dnp no)
 		(uuid "c237defa-f677-4f90-9eb2-c816b0eff9a3")
 		(property "Reference" "C207"
-			(at 44.196 54.61 90)
+			(at 46.482 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17584,6 +19092,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C207")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C207")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C207")
 					(unit 1)
 				)
@@ -17670,6 +19190,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R227")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R227")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17745,6 +19277,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C226")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C226")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C226")
 					(unit 1)
 				)
@@ -17828,6 +19372,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C224")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C224")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17901,6 +19457,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0225")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0225")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0225")
 					(unit 1)
 				)
@@ -17979,6 +19547,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0227")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0227")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0227")
 					(unit 1)
 				)
@@ -18065,6 +19645,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R224")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R224")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18147,6 +19739,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "J206")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18220,6 +19824,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0233")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0233")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0233")
 					(unit 1)
 				)
@@ -18302,6 +19918,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18379,6 +20007,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R209")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R209")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R209")
 					(unit 1)
 				)
@@ -18465,6 +20105,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J203")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "J203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18543,6 +20195,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0237")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0237")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18579,7 +20243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 160.9852 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18621,6 +20285,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "C211")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C211")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "C211")
 					(unit 1)
 				)
@@ -18704,6 +20380,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R226")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R226")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18777,6 +20465,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0223")
 					(unit 1)
 				)
@@ -18860,6 +20560,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18934,6 +20646,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0246")
 					(unit 1)
 				)
@@ -19019,6 +20743,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R222")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R222")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19096,6 +20832,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0236")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "#PWR0236")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19169,6 +20917,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0208")
 					(unit 1)
 				)
@@ -19255,6 +21015,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R212")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R212")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19329,6 +21101,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0206")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0206")
 					(unit 1)
 				)
@@ -19415,6 +21199,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "J204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "J204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19489,6 +21285,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0224")
 					(unit 1)
 				)
@@ -19575,6 +21383,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R220")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "R220")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19649,6 +21469,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0205")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0205")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0205")
 					(unit 1)
 				)
@@ -19734,6 +21566,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C202")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19808,6 +21652,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0218")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0218")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0218")
 					(unit 1)
 				)
@@ -19966,10 +21822,22 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "U206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "U206")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_PMOS")
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
 		(at 185.42 31.75 90)
 		(unit 1)
 		(body_style 1)
@@ -19978,7 +21846,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f243f513-f2cc-41f0-9601-3ccc62e31037")
 		(property "Reference" "Q204"
 			(at 185.42 22.86 90)
@@ -19990,8 +21857,8 @@
 				)
 			)
 		)
-		(property "Value" "PMOS 30V TBD"
-			(at 185.42 25.4 90)
+		(property "Value" "IPD042P03L3G"
+			(at 188.722 25.146 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20000,7 +21867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 182.88 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -20022,7 +21889,7 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor"
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
 			(at 185.42 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -20033,18 +21900,30 @@
 				)
 			)
 		)
-		(pin "S"
+		(pin "1"
 			(uuid "52cb0441-4853-4340-a56a-b8d66919ff6f")
 		)
-		(pin "G"
+		(pin "2"
 			(uuid "6ea43e0c-f71c-412c-b3ad-74692290787d")
 		)
-		(pin "D"
+		(pin "3"
 			(uuid "583af6af-5c86-4887-9fa2-f43441a1a436")
 		)
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "Q204")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "Q204")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "Q204")
 					(unit 1)
 				)
@@ -20130,6 +22009,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C215")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C215")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20204,6 +22095,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "#PWR0239")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "#PWR0239")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "#PWR0239")
 					(unit 1)
 				)
@@ -20285,6 +22188,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "D206")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "D206")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "D206")
 					(unit 1)
 				)
@@ -20371,6 +22286,18 @@
 					(unit 1)
 				)
 			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "C227")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
+					(reference "C227")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20448,6 +22375,18 @@
 		(instances
 			(project "pduprojectfinal"
 				(path "/345791fa-aeeb-4c58-9c8b-2e7b24b5358d/bed701fa-fd24-46cc-838c-fa2967f97bc9"
+					(reference "R228")
+					(unit 1)
+				)
+			)
+			(project "pdurocket"
+				(path "/7ef55eb6-2243-41d1-9a28-46dd1165bfe3/391ac5c1-802e-422d-bc54-cf4ce4971ef9"
+					(reference "R228")
+					(unit 1)
+				)
+			)
+			(project "sch2 (3)"
+				(path "/dd4967e3-3877-48f1-9f7a-c7ea129093a5"
 					(reference "R228")
 					(unit 1)
 				)

@@ -32,7 +32,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sch2.kicad_sch"
+		(property "Sheetfile" "sch2 (3).kicad_sch"
 			(at -321.31 199.9746 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -78,7 +78,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "sch2 (2).kicad_sch"
 			(at -645.16 205.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
